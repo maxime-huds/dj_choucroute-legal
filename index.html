@@ -1,23 +1,65 @@
 <!doctype html>
 <html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>DJ_choucroute</title><style>
-:root{--bg:#fff;--fg:#1f2328;--muted:#59636e;--line:#d1d9e0;--accent:#5865f2}
-@media (prefers-color-scheme:dark){:root{--bg:#0f1115;--fg:#e6e8eb;--muted:#9aa4b2;--line:#2a2f38;--accent:#8c96ff}}
-body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.65 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
-main{max-width:46rem;margin:0 auto;padding:2rem 16px 4rem}
-h1{font-size:1.8rem;margin:.2rem 0 .3rem}h2{font-size:1.25rem;margin:2rem 0 .5rem;padding-top:1rem;border-top:1px solid var(--line)}
-h3{font-size:1.05rem;margin:1.4rem 0 .3rem}p,li{margin:.4rem 0}.muted{color:var(--muted);font-size:.92rem}
-a{color:var(--accent)}nav{display:flex;gap:1rem;flex-wrap:wrap;margin-bottom:1rem;font-size:.95rem}
-.lang{margin-top:2.5rem;padding-top:1rem;border-top:3px solid var(--line)}
-</style></head><body><main>
-<nav><a href="index.html">DJ_choucroute</a><a href="terms.html">Conditions d'utilisation / Terms</a><a href="privacy.html">Confidentialité / Privacy</a></nav>
+<title>DJ Choucroute – Votre bot musique sur Discord</title><meta name="description" content="Bot Discord de musique : YouTube, Spotify, Apple Music et Deezer, albums, playlists et file d'attente."><meta name="theme-color" content="#050807">
+<link rel="icon" href="assets/favicon.png">
+<meta property="og:title" content="DJ Choucroute – Votre bot musique sur Discord"><meta property="og:description" content="Bot Discord de musique : YouTube, Spotify, Apple Music et Deezer, albums, playlists et file d'attente."><meta property="og:type" content="website"><meta property="og:image" content="assets/partage.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Condensed:ital,wght@1,800&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css"></head><body><header class="top"><div class="wrap">
+<a class="brand" href="index.html"><img src="assets/logo.png" alt=""><span class="display">DJ Choucroute</span></a>
+<nav><a class="hide-s" href="index.html#fonctions">Fonctions</a><a class="hide-s" href="index.html#commandes">Commandes</a><a href="terms.html">Conditions</a><a href="privacy.html">Confidentialité</a></nav>
+</div></header>
+<div class="hero"><img src="assets/banniere.jpg" alt="DJ Choucroute — Votre bot musique sur Discord !"></div>
+<div class="wrap intro">
+  <p>Colle un lien <strong>YouTube, Spotify, Apple Music ou Deezer</strong>, ou tape simplement le nom d'un titre. DJ Choucroute le lit dans ton salon vocal, gère la file d'attente et enchaîne les morceaux sans temps mort.</p>
+  <div class="cta"><a class="btn primary" href="https://discord.com/oauth2/authorize?client_id=REMPLACE_PAR_TON_CLIENT_ID&permissions=3165184&scope=bot%20applications.commands"><span>＋ Ajouter à Discord</span></a><a class="btn ghost" href="#commandes"><span>Voir les commandes</span></a></div>
+  <div class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+</div>
 
-<h1>DJ_choucroute</h1>
-<p>Bot Discord de musique : lecture de titres, albums et playlists (YouTube, Spotify, Apple Music, Deezer) avec file d'attente.<br>
-<span class="muted">A Discord music bot: plays tracks, albums and playlists (YouTube, Spotify, Apple Music, Deezer) with a queue.</span></p>
-<ul>
-<li><a href="terms.html">Conditions d'utilisation / Terms of Service</a></li>
-<li><a href="privacy.html">Politique de confidentialité / Privacy Policy</a></li>
-</ul>
+<section id="fonctions"><div class="wrap">
+  <p class="kicker">Ce qu'il sait faire</p><h2 class="display">Tout pour mettre l'ambiance</h2>
+  <div class="grid">
+    <div class="card"><div class="ico">🔗</div><h3 class="display">Tous tes liens</h3><p>YouTube, Spotify, Apple Music, Deezer : un lien, un titre, une playlist ou un album. Ou une simple recherche par nom.</p></div>
+    <div class="card"><div class="ico">📃</div><h3 class="display">Albums &amp; playlists</h3><p>Ajoute tout d'un coup, dans l'ordre ou en <strong>aléatoire</strong> 🔀 : à toi de choisir à chaque commande.</p></div>
+    <div class="card"><div class="ico">🎶</div><h3 class="display">File d'attente</h3><p>Plusieurs <code>/play</code> à la suite jouent l'un après l'autre. Choisis de l'ajouter à la fin, ou de le lire <strong>juste après</strong> le titre en cours.</p></div>
+    <div class="card"><div class="ico">🖼️</div><h3 class="display">Affichage soigné</h3><p><code>/queue</code> montre la pochette en grand, la barre de progression, l'heure de passage de chaque titre et les pages à feuilleter.</p></div>
+    <div class="card"><div class="ico">⚡</div><h3 class="display">Enchaîne sans blanc</h3><p>Le titre suivant est préparé pendant que le précédent joue : le passage — ou un skip — est quasi instantané.</p></div>
+    <div class="card"><div class="ico">🔒</div><h3 class="display">Respecte ton serveur</h3><p>Commandes limitables à certains salons, aucune lecture de tes messages, aucune donnée revendue.</p></div>
+  </div>
+</div></section>
 
-</main></body></html>
+<section><div class="wrap">
+  <p class="kicker">Compatible avec</p><h2 class="display">Tes plateformes</h2>
+  <div class="chips"><div class="chip"><span>🔴 YouTube</span></div><div class="chip"><span>🟢 Spotify</span></div><div class="chip"><span>🍎 Apple Music</span></div><div class="chip"><span>🟣 Deezer</span></div></div>
+  <p class="note" style="color:var(--muted);margin-top:1rem;font-size:.95rem">Pour Spotify, Apple Music et Deezer, le bot lit les infos du titre puis cherche la version correspondante sur YouTube.</p>
+</div></section>
+
+<section id="commandes"><div class="wrap">
+  <p class="kicker">Mode d'emploi</p><h2 class="display">Les commandes</h2>
+  <div class="cmds">
+    <div class="cmd"><code>/play <span class="opt">lien [mode] [position]</span></code><small>Joue un titre, un album ou une playlist (lien ou recherche).</small></div>
+    <div class="cmd"><code>/skip</code><small>Passe au titre suivant.</small></div>
+    <div class="cmd"><code>/queue <span class="opt">[page]</span></code><small>Affiche la file d'attente, avec pochette et heures de passage.</small></div>
+    <div class="cmd"><code>/shuffle</code><small>Mélange la file d'attente.</small></div>
+    <div class="cmd"><code>/remove <span class="opt">position</span></code><small>Retire un titre de la file.</small></div>
+    <div class="cmd"><code>/clear</code><small>Vide la file (le titre en cours continue).</small></div>
+    <div class="cmd"><code>/pause</code><small>Met la lecture en pause.</small></div>
+    <div class="cmd"><code>/resume</code><small>Reprend la lecture.</small></div>
+    <div class="cmd"><code>/stop</code><small>Arrête tout et vide la file.</small></div>
+    <div class="cmd"><code>/leave</code><small>Quitte le salon vocal.</small></div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <p class="kicker">Prêt en 30 secondes</p><h2 class="display">Comment ça marche</h2>
+  <div class="steps">
+    <div class="step"><h3 class="display">Ajoute le bot</h3><p>Clique sur « Ajouter à Discord » et choisis ton serveur.</p></div>
+    <div class="step"><h3 class="display">Rejoins un vocal</h3><p>Entre dans un salon vocal : le bot viendra t'y retrouver.</p></div>
+    <div class="step"><h3 class="display">Lance la musique</h3><p>Tape <code>/play</code> avec un lien ou un nom de titre. C'est parti 🎧</p></div>
+  </div>
+</div></section>
+
+<section class="final"><div class="wrap">
+  <h2 class="display">Prêt à faire danser ton serveur ?</h2>
+  <div class="cta"><a class="btn primary" href="https://discord.com/oauth2/authorize?client_id=REMPLACE_PAR_TON_CLIENT_ID&permissions=3165184&scope=bot%20applications.commands"><span>＋ Ajouter à Discord</span></a></div>
+</div></section>
+<footer><div class="wrap"><div><a href="terms.html">Conditions d'utilisation</a><a href="privacy.html">Politique de confidentialité</a></div>
+<div>DJ_choucroute · non affilié à Discord, YouTube, Spotify, Apple Music ni Deezer</div></div></footer></body></html>
